@@ -1,0 +1,20 @@
+h1{
+  font-family: Libre Baskerville, serif;
+  text-transform: uppercase;
+}
+html{
+  background-color: black;
+}
+img{
+  border: white solid 5px;
+  width: 665px;
+}
+.all{
+  color: white;
+  text-align: center;
+}
+div{
+  margin-left: 25%;
+  width: 50%;
+  margin-top: 60px;
+}
